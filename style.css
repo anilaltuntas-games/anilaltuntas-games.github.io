@@ -50,3 +50,5 @@ footer a{color:var(--muted)}
 [data-l]{display:none}
 html[lang="tr"] [data-l="tr"],html[lang="en"] [data-l="en"]{display:revert}
 @media (max-width:720px){.hero{grid-template-columns:1fr;text-align:left;padding-top:32px}.hero img.icon{width:96px;height:96px;border-radius:22px}.grid3{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.doc .note{background:rgba(96,255,225,.08);border-left:3px solid #60ffe1;padding:10px 12px;border-radius:6px}
